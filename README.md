@@ -12,4 +12,10 @@ This machine already has it at `~/.config/omarchy/themes/hackers-1995`:
 omarchy theme set hackers-1995
 ```
 
-`omarchy theme install` clones a repo root as the theme, so this monorepo is not an install URL. To share just that theme, publish `hackers-1995/` as `omarchy-hackers-1995-theme`.
+End users should install the standalone theme:
+
+```bash
+omarchy theme install https://github.com/sshbrian/omarchy-hackers-1995-theme
+```
+
+This repo is the workshop (sources, upscaler, generated app configs).
